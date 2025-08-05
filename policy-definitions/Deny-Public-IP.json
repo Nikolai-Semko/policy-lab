@@ -1,0 +1,18 @@
+{
+  "mode": "All",
+  "policyRule": {
+    "if": {
+      "field": "type",
+      "equals": "Microsoft.Network/publicIPAddresses"
+    },
+    "then": {
+      "effect": "deny"
+    }
+  },
+  "parameters": {},
+  "metadata": {
+    "category": "Security",
+    "displayName": "Deny-Public-IP",
+    "description": "Prevents creation of Public IP addresses"
+  }
+}

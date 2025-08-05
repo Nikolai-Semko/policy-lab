@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "displayName": "MapleTech Secure Foundation",
+    "description": "Comprehensive security and compliance initiative for MapleTech Solutions including region restrictions, mandatory tagging, and public IP blocking",
+    "metadata": {
+      "category": "Security"
+    },
+    "policyDefinitions": [
+      {
+        "policyDefinitionId": "/subscriptions/{subscription-id}/providers/Microsoft.Authorization/policyDefinitions/Only-CanadaCentral",
+        "parameters": {}
+      },
+      {
+        "policyDefinitionId": "/subscriptions/{subscription-id}/providers/Microsoft.Authorization/policyDefinitions/Require-ProjectName-Tag",
+        "parameters": {}
+      },
+      {
+        "policyDefinitionId": "/subscriptions/{subscription-id}/providers/Microsoft.Authorization/policyDefinitions/Deny-Public-IP",
+        "parameters": {}
+      }
+    ]
+  }
+}

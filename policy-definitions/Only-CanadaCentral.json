@@ -1,0 +1,23 @@
+{
+  "mode": "All",
+  "policyRule": {
+    "if": {
+      "not": {
+        "field": "location",
+        "in": [
+          "canadacentral",
+          "global"
+        ]
+      }
+    },
+    "then": {
+      "effect": "deny"
+    }
+  },
+  "parameters": {},
+  "metadata": {
+    "category": "Compliance",
+    "displayName": "Only-CanadaCentral",
+    "description": "Denies any resource that is not being deployed in the Canada Central region"
+  }
+}
